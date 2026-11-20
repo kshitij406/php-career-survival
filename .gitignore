@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets: .env at any depth. The only one in use is vendor/techarena-career-sim/.env (API key).
+.env
+.env.*
+
+# JiuwenSwarm (vendored source and local runtime state)
+vendor/
+.jw/
+
+# Logs and run output
+*.log
+logs/
+eval/runs/*
+!eval/runs/.gitkeep
+.career_sim_runner/
+
+# Built submission archives
+dist/
+
+# Bot output: server state, raw per-game logs and dev dataset text, never published.
+# Curated summaries (tools/bot/results/*_summary.md) are tracked; regenerated raw outputs are not.
+tools/bot/runs/
+# Engine state databases anywhere
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+tools/bot/results/*.csv
+tools/bot/results/mechanics_draft.md
+tools/bot/results/progress.md
+
+# Video is recorded separately and kept out of git (size)
+solution/presentation.mp4
+
+# Game logs contain dev dataset text: local only
+gamelogs/
+
+# Paid-run queue logs (large); results/run_queue.jsonl is tracked
+results/logs/
