@@ -42,3 +42,12 @@ gamelogs/
 
 # Paid-run queue logs (large); results/run_queue.jsonl is tracked
 results/logs/
+
+# Local tooling and paid-run records
+.claude/
+.mcp.json
+results/
+tools/commit.sh
+tools/compare_versions.py
+tools/run_queue.sh
+tools/hooks/

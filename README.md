@@ -15,11 +15,9 @@ A single JiuwenSwarm `0.2.4b3` agent (single-agent mode, `deepseek-v4-flash`) pl
 | `solution/design/decision_report.md` | Decision approach, information used, risks, generalisation, token efficiency |
 | `solution/design/skills_design.md` | What each Skill does and how the outputs combine |
 | `solution/design/paid_runs.md` | Every version we played on the competition stack, with scores and lessons |
-| `results/run_queue.jsonl` | One line per paid run: score, grades, promotions, tokens per month, cost |
-| `tools/` | Run analyser, metrics, paid-run queue and watchdog, game logger, dev-text scanner |
+| `tools/` | Run analyser, metrics, paid-run watchdog, game logger, dev-text scanner |
 | `tools/bot/` | Rule-based test bot that plays the dev game through the official MCP server (no model) |
 | `tools/bot/results/` | Bot experiment summaries behind the quarter-end rules |
-| `.claude/` | Claude Code subagent used as a free stand-in player, plus the hook that limits it to the game tools and the Skills folder |
 
 ## The approach in brief
 
@@ -42,7 +40,7 @@ See `solution/design/paid_runs.md` for the data.
 
 - This is a cleaned snapshot, not the development repository. Development logs, the organisers' documentation and all game logs are left out.
 - The bot's keyword lists and the game logger's remark phrases are emptied here because they quoted short phrases from the development dataset. The bot and logger still run, but story-option heuristics and remark parsing are inert.
-- The tools expect the official participation repository under `vendor/techarena-career-sim` (not included). `.mcp.json` uses paths relative to the repo root.
+- The tools expect the official participation repository under `vendor/techarena-career-sim` (not included).
 - `solution/presentation.mp4` (the video) is not included.
 
 ## Licence
